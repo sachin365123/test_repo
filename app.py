@@ -9,7 +9,7 @@ class MyApp(BaseHTTPRequestHandler):
         html = """
         <html>
             <body>
-                <h1>Hello from Azure VM!</h1>
+                <h1>Hello from Sachin Azure VM!</h1>
                 <p>My first Docker application.</p>
             </body>
         </html>
